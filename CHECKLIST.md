@@ -2,7 +2,7 @@
 
 Change `[ ]` to `[x]` as you finish each step, then commit.
 
-- [ ] 1. Made my own copy with **Use this template**
+- [X] 1. Made my own copy with **Use this template**
 - [ ] 2. Cloned it and ran `python/summary.py` or `r/summary.R`
 - [ ] 3. Filled in `MY_ANALYSIS.md`, ignored `results_summary.csv`, committed and pushed
 - [ ] 4. Opened an issue, made a branch, merged a pull request that closes the issue
