@@ -7,4 +7,4 @@ Change `[ ]` to `[x]` as you finish each step, then commit.
 - [x] 3. Filled in `MY_ANALYSIS.md`, ignored `results_summary.csv`, committed and pushed
 - [X] 4. Opened an issue, made a branch, merged a pull request that closes the issue
 - [X] 5. Added `CITATION.cff` and published release `v1.0.0`
-- [ ] 6. Checked for data and secrets, and opened my link in a private window without signing in
+- [X] 6. Checked for data and secrets, and opened my link in a private window without signing in
