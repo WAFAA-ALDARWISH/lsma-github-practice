@@ -40,7 +40,7 @@
 
 # \## What I learned about GitHub
 
-# 
+## Note
 
-# I learned how to make my own copy of a template, clone it to my computer and run the code. Git keeps a history of my changes, and I can share them by committing and pushing.
-
+I ran python/summary.py on the data in the data folder. The script produced results_summary.csv, which gives a short numerical summary of the dataset. This is my first practice analysis, and I used it to learn the issue, branch and pull request workflow on GitHub.
+Add short analysis note
